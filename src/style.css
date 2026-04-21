@@ -1,0 +1,29 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #f5f5f5;
+  color: #1f1f1f;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.page {
+  padding: 24px;
+}
+
+.hint {
+  font-size: 16px;
+}
+
+.demo-card {
+  width: 320px;
+}
+
+body.ctrl-active [data-ctrl-highlight] {
+  outline: 2px dashed #faad14;
+  outline-offset: 4px;
+}
